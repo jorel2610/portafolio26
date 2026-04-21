@@ -1,0 +1,27 @@
+.navbar, .flex-sobre-mi, .campo, .formulario, .whatsapp-float {
+    display: flex;
+}
+
+.navbar {
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 10%;
+    background: var(--blanco);
+    border-bottom: 7px solid var(--borde);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 1rem;
+}
+
+.grid-proyectos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 29px;
+    margin-top: 20px;
+}

@@ -1,0 +1,22 @@
+.formulario, .campo { flex-direction: column; gap: 20px; }
+.campo { gap: 8px; }
+
+input, textarea {
+    width: 100%;
+    padding: 1rem;
+    border-radius: 12px;
+    border: 1px solid var(--borde);
+    background: #f4f6fb;
+}
+
+.boton-enviar {
+    background: var(--primario);
+    padding: 1rem;
+    border: none;
+    border-radius: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton-enviar:hover { background: #000000; color: #ffffff; }

@@ -1,0 +1,12 @@
+.whatsapp-float {
+    position: fixed;
+    bottom: 20px; right: 20px;
+    width: 60px; height: 60px;
+    background: #48ff00b9;
+    border-radius: 50%;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+footer { text-align: center; padding: 4rem 0; opacity: 0.8; }

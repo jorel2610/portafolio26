@@ -1,0 +1,18 @@
+.container { max-width: 1000px; margin: 50px auto; padding: 0 20px; }
+
+.hero h1 { font-size: 3.5rem; line-height: 1.1; letter-spacing: -2px; margin-bottom: 1rem; }
+.hero p { font-size: 1.45rem; color: var(--texto-suave); }
+
+.tarjeta-elegante {
+    background: var(--blanco);
+    padding: 1.5rem;
+    border-radius: 20px;
+    border: 2px solid #fff;
+    transition: 0.3s;
+    margin-bottom: 26px;
+}
+
+.tarjeta-elegante:hover { transform: translateY(-8px); }
+
+.flex-sobre-mi { justify-content: space-between; align-items: center; gap: 12rem; }
+.logo-tarjeta { font-size:2rem; opacity: 0.2; flex-shrink: 0; }
